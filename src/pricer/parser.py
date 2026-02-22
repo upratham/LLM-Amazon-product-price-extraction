@@ -1,4 +1,4 @@
-from src.pricer.items import Item
+from pricer.items import Item
 import json
 import re
 
